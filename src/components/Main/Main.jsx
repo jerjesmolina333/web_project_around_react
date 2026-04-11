@@ -5,6 +5,9 @@ import EditProfile from "./components/Popup/EditProfile/EditProfile";
 import Card from "../Main/components/Card/Card";
 import NewCard from "./components/Popup/NewCard/NewCard";
 import api from "../../utils/Api";
+import addButton from "../../../images/AddButton.png";
+import editButton from "../../../images/EditButton.png";
+import editAvatarIcon from "../../../images/Icono_ed_avatar.png";
 
 import {
   CurrentUserContext,
@@ -93,7 +96,7 @@ export default function Main(props) {
               alt="User photo"
             />
             <img
-              src="../images/Icono_ed_avatar.png"
+              src={editAvatarIcon}
               className="profile__img-edit-avatar"
               onClick={() => props.onOpenPopup(editAvatarPopup)}
             />
@@ -107,7 +110,7 @@ export default function Main(props) {
                 aria-label="Editar perfil"
               >
                 <img
-                  src="../images/EditButton.png"
+                  src={editButton}
                   className="profile__edit-image"
                   alt="Edit Button"
                   onClick={() => props.onOpenPopup(editProfilePopup)}
@@ -119,7 +122,7 @@ export default function Main(props) {
 
           <button className="profile__boton-plus" aria-label="Agrega imagen">
             <img
-              src="../images/AddButton.png"
+              src={addButton}
               className="profile__plus"
               alt="Add button"
               onClick={() => props.onOpenPopup(newCardPopup)}
