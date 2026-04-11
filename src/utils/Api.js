@@ -173,7 +173,7 @@ const api = new Api(
     linkUser: "https://around-api.es.tripleten-services.com/v1/users/me",
     linkImags: "https://around-api.es.tripleten-services.com/v1/cards/",
   },
-  params
+  params,
 );
 
 export default api;

@@ -6,6 +6,7 @@ export default function ImagePopup(props) {
     debugger;
     props.onCloseImg();
   }
+
   return (
     <div className="modal-overlay">
       <div className="popup-imag__container">
